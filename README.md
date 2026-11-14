@@ -26,4 +26,4 @@ Cloud and Identity Security Specialist focused on engineering enterprise Identit
 ---
 
 ## Featured Lab Repository
-- **[Cloud-IAM-Security-LAB](https://github.com/getenewoldu-tech/Cloud-IAM-Security-LAB)**: Production-aligned identity laboratories covering least-privilege policy engineering, Azure Entra ID governance, SailPoint IGA integration, cryptographic controls, and multi-region network segmentation.
+- **[Cloud-IAM-Security-LAB](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB)**: Production-aligned identity laboratories covering least-privilege policy engineering, Azure Entra ID governance, SailPoint IGA integration, cryptographic controls, and multi-region network segmentation.
