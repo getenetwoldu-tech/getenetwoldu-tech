@@ -1,29 +1,61 @@
-## Hi there 👋
+# Hi, I'm Getenet Woldu 👋
 
-# Getenet Woldu
-### Cloud Security & Identity Engineering | Multi-Cloud IAM | Identity Governance & Administration
-
----
+**Cloud Engineering | Identity & Access Management | Cloud Security**
 
 ## About Me
-Cloud and Identity Security Specialist focused on engineering enterprise Identity & Access Management (IAM) systems, least-privilege architecture, and automated identity governance workflows. Hands-on experience across AWS, Microsoft Azure, Microsoft Entra ID, and SailPoint IGA.
 
-- Currently building: Multi-Cloud IAM & Security Engineering Sandbox
-- Primary Focus: Directory Federation (SAML/SCIM), RBAC/ABAC Policy Design, Zero Trust Engineering
-- Certifications: Azure Security Engineer (AZ-500) | Identity & Access Administrator (SC-300) | AWS Cloud Practitioner | CompTIA Security+ | CompTIA Network+ | CompTIA A+ | Linux Professional | ITIL 4 Foundation
+I am an IT and cybersecurity professional developing practical skills in AWS cloud engineering, identity and access management, infrastructure security, and automation.
 
----
+I am currently attending the Per Scholas AWS re/Start program, with expected graduation in January 2027.
 
-## Technical Skillset
+My focus is on building, securing, monitoring, and troubleshooting cloud environments while applying least-privilege security principles.
 
-| Category | Domain Technologies |
-| :--- | :--- |
-| **Identity & Governance** | Microsoft Entra ID, SailPoint IGA, SAML 2.0, SCIM, OAuth 2.0 / OIDC, RBAC / ABAC, Privileged Identity Management (PIM) |
-| **Cloud Platforms** | Amazon Web Services (AWS IAM, KMS, S3, VPC), Microsoft Azure (Entra ID, Azure Security Center) |
-| **Scripting & Automation** | PowerShell, Python, Bash, Shell Scripting |
-| **Systems & Infrastructure** | Linux Administration (Ubuntu), macOS Terminal, Virtualization (UTM), Cloud Networking (VPCs, Subnets, Security Groups) |
+## Featured AWS Portfolio
 
----
+[Cloud-IAM-Security-LAB](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB)
 
-## Featured Lab Repository
-- **[Cloud-IAM-Security-LAB](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB)**: Production-aligned identity laboratories covering least-privilege policy engineering, Azure Entra ID governance, SailPoint IGA integration, cryptographic controls, and multi-region network segmentation.
+My portfolio documents hands-on AWS labs, implementation steps, technical challenges, security configurations, and validation results.
+
+### Flagship Project Roadmap
+
+| Project | Technologies | Status |
+|---|---|---|
+| Least-Privilege IAM & CloudTrail | IAM, S3, CloudTrail, JSON | In Progress |
+| Segmented VPC + EC2 + CloudWatch | VPC, EC2, Linux, CloudWatch | Planned |
+| Python Lambda + EventBridge Reporter | Python, Boto3, Lambda, EventBridge | Planned |
+
+## Technical Skills & Areas of Practice
+
+| Category | Technologies |
+|---|---|
+| Cloud Computing | AWS, Microsoft Azure |
+| Identity & Access Management | AWS IAM, Microsoft Entra ID, RBAC, ABAC, MFA, Least Privilege |
+| Cloud Security | IAM Policies, S3 Security, KMS, Secrets Manager |
+| Cloud Networking | VPC, Subnets, Route Tables, Security Groups, TCP/IP, DNS |
+| Monitoring & Auditing | CloudTrail, CloudWatch |
+| Operating Systems | Linux, Ubuntu, Windows, macOS |
+| Scripting & Automation | Python, Bash, PowerShell, Boto3 |
+| Development Tools | Git, GitHub, JSON, AWS CLI |
+
+## Certifications
+
+- AWS Certified Cloud Practitioner
+- Microsoft Certified: Azure Security Engineer Associate (AZ-500)
+- Microsoft Certified: Identity and Access Administrator Associate (SC-300)
+- CompTIA Security+
+- CompTIA Network+
+- CompTIA A+
+- Linux Professional certification
+- ITIL 4 Foundation
+
+## Professional Interests
+
+- Cloud Engineering
+- Identity and Access Management
+- Cloud Security
+- Infrastructure Operations
+- Security Monitoring and Automation
+
+## Connect With Me
+
+[LinkedIn](https://www.linkedin.com/in/getenetwoldu-cybersecurity)
