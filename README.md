@@ -20,9 +20,18 @@ My portfolio documents hands-on AWS labs, implementation steps, technical challe
 
 | Project | Technologies | Status |
 |---|---|---|
-| Least-Privilege IAM & CloudTrail | IAM, S3, CloudTrail, JSON | In Progress |
-| Segmented VPC + EC2 + CloudWatch | VPC, EC2, Linux, CloudWatch | Planned |
-| Python Lambda + EventBridge Reporter | Python, Boto3, Lambda, EventBridge | Planned |
+| [01 — AWS IAM, Least Privilege & CloudTrail](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-1-aws-iam) | IAM, RBAC, S3, CloudTrail, JSON | ✅ Lab completed |
+| [02 — Harbor View: AWS Cloud Infrastructure & High Availability](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-2-harbor-view) | VPC, EC2, RDS, ALB, Auto Scaling, IAM, SSM, CloudWatch | ✅ Lab completed |
+| 03 — Python AWS Security Automation | Python, Boto3, Lambda, EventBridge, CloudWatch | 📋 Planned |
+
+### Implementation Highlights
+
+- Passed 9 out of 9 simulated IAM authorization tests.
+- Investigated and documented 6 CloudTrail management events.
+- Deployed AWS web infrastructure across two Availability Zones.
+- Implemented private PostgreSQL database placement and restricted network access.
+- Validated automatic EC2 instance replacement following a controlled Apache service failure.
+- Documented 56 implementation evidence screenshots across two flagship projects.
 
 ## Technical Skills & Areas of Practice
 
