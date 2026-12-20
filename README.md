@@ -1,39 +1,41 @@
 # Hi, I'm Getenet Woldu 👋
 
-**Cloud Engineering | Identity & Access Management | Cloud Security**
+**Cloud Support | Identity & Access Management | AWS Cloud Security**
 
 ## About Me
 
-I am an IT and cybersecurity professional developing practical skills in AWS cloud engineering, identity and access management, infrastructure security, and automation.
+I am an IT and cybersecurity professional focused on cloud infrastructure, identity and access management, technical troubleshooting, and automation.
 
 I am currently attending the Per Scholas AWS re/Start program, with expected graduation in January 2027.
 
-My focus is on building, securing, monitoring, and troubleshooting cloud environments while applying least-privilege security principles.
+My hands-on projects demonstrate my ability to deploy, secure, monitor, automate, and troubleshoot AWS environments while applying least-privilege security principles.
 
 ## Featured AWS Portfolio
 
-[Cloud-IAM-Security-LAB](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB)
+[View My AWS Cloud & IAM Security Portfolio](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB)
 
-My portfolio documents hands-on AWS labs, implementation steps, technical challenges, security configurations, and validation results.
-
-### Flagship Project Roadmap
+### Completed Flagship Projects
 
 | Project | Technologies | Status |
 |---|---|---|
-| [01 — AWS IAM, Least Privilege & CloudTrail](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-1-aws-iam) | IAM, RBAC, S3, CloudTrail, JSON | ✅ Lab completed |
-| [02 — Harbor View: AWS Cloud Infrastructure & High Availability](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-2-harbor-view) | VPC, EC2, RDS, ALB, Auto Scaling, IAM, SSM, CloudWatch | ✅ Lab completed |
-| 03 — Python AWS Security Automation | Python, Boto3, Lambda, EventBridge, CloudWatch | 📋 Planned |
+| [01 — AWS IAM, Least Privilege & CloudTrail](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-1-aws-iam) | IAM, RBAC, S3, CloudTrail, JSON | ✅ Completed |
+| [02 — Harbor View: AWS Cloud Infrastructure & High Availability](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-2-harbor-view) | VPC, EC2, RDS, ALB, Auto Scaling, SSM, CloudWatch | ✅ Completed |
+| [03 — AWS Security Resource Reporter](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-3-aws-security-resource-reporter) | Python, Boto3, Lambda, EventBridge Scheduler, IAM, CloudWatch Logs | ✅ Completed |
 
 ### Implementation Highlights
 
 - Passed 9 out of 9 simulated IAM authorization tests.
 - Investigated and documented 6 CloudTrail management events.
+- Implemented custom IAM policies and least-privilege access controls.
 - Deployed AWS web infrastructure across two Availability Zones.
 - Implemented private PostgreSQL database placement and restricted network access.
 - Validated automatic EC2 instance replacement following a controlled Apache service failure.
-- Documented 56 implementation evidence screenshots across two flagship projects.
+- Developed a Python and Boto3 Lambda function to collect EC2, S3, and IAM resource inventory.
+- Verified manual and recurring scheduled Lambda executions.
+- Implemented separate IAM execution roles, structured CloudWatch logging, and lab cost controls.
+- Documented 78 implementation evidence screenshots across three flagship projects.
 
-## Technical Skills & Areas of Practice
+## Technical Skills
 
 | Category | Technologies |
 |---|---|
@@ -43,7 +45,7 @@ My portfolio documents hands-on AWS labs, implementation steps, technical challe
 | Cloud Networking | VPC, Subnets, Route Tables, Security Groups, TCP/IP, DNS |
 | Monitoring & Auditing | CloudTrail, CloudWatch |
 | Operating Systems | Linux, Ubuntu, Windows, macOS |
-| Scripting & Automation | Python, Bash, PowerShell, Boto3 |
+| Automation | Python, Boto3, Bash, PowerShell, AWS Lambda, EventBridge |
 | Development Tools | Git, GitHub, JSON, AWS CLI |
 
 ## Certifications
@@ -57,14 +59,14 @@ My portfolio documents hands-on AWS labs, implementation steps, technical challe
 - Linux Professional certification
 - ITIL 4 Foundation
 
-## Professional Interests
+## Career Focus
 
-- Cloud Engineering
-- Identity and Access Management
-- Cloud Security
-- Infrastructure Operations
-- Security Monitoring and Automation
+- AWS Cloud Support Associate
+- Junior Cloud Engineer
+- IAM Analyst
+- Access Provisioning Specialist
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/getenetwoldu-cybersecurity)
+- [LinkedIn](https://www.linkedin.com/in/getenetwoldu-cybersecurity)
+- [AWS Cloud & IAM Security Portfolio](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB)
