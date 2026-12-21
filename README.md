@@ -1,6 +1,6 @@
 # Hi, I'm Getenet Woldu 👋
 
-**Cloud Support | Identity & Access Management | AWS | Microsoft Entra ID | Python & PowerShell Automation**
+**Cloud Support | IAM | AWS | Microsoft Entra ID | Linux | Python & PowerShell | Per Scholas AWS re/Start
 
 ## About Me
 
