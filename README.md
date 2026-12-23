@@ -29,6 +29,13 @@ I am particularly interested in identity lifecycle management, enterprise single
 | [03 – AWS Security Resource Reporter](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-3-aws-security-resource-reporter) | Python, Boto3, Lambda, EventBridge Scheduler, IAM, CloudWatch Logs | ✅ Completed |
 | [06 – Enterprise Identity Lifecycle Management](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-6-azure-identity-lifecycle-management) | Microsoft Entra ID, Microsoft Graph, PowerShell, Joiner–Mover–Leaver, Audit Logs | ✅ Core lab completed |
 | [07 – Microsoft Entra Enterprise SSO & Authentication Management](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-7-azure-enterprise-sso) | Microsoft Entra ID, SAML 2.0, SSO, MFA, Application Assignments, Authentication Troubleshooting | ✅ Core lab completed |
+| [08 – Enterprise IAM Automation & Access Auditing](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB/tree/main/project-8-enterprise-iam-automation) | Microsoft Entra ID, Microsoft Graph, PowerShell, Access Auditing, Identity Governance, Automated Testing | ✅ Completed |
+
+**IAM Automation Highlight:** Audited nine identities,
+reviewed four security groups, detected both simulated access
+violations, generated seven original CSV reports and successfully
+reran all six published offline validation tests.
+
 
 ## Implementation Highlights
 
