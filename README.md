@@ -20,6 +20,8 @@ I am particularly interested in identity lifecycle management, enterprise single
 
 [View My Cloud & Enterprise IAM Security Portfolio](https://github.com/getenetwoldu-tech/Cloud-IAM-Security-LAB)
 
+**Portfolio:** 8 flagship projects and 3 supporting AWS security labs (11 published project folders).
+
 ### Completed Flagship Projects
 
 | Project | Technologies | Status |
@@ -50,6 +52,13 @@ reran all six published offline validation tests.
 - Reviewed AWS CloudTrail and CloudWatch logs for operational monitoring and security auditing.
 - Developed automated AWS resource reporting using Python, Boto3, Lambda, and EventBridge Scheduler.
 
+### Cross-Cloud Identity Federation
+
+- Federated Microsoft Entra ID with AWS IAM using SAML 2.0 and AWS STS.
+- Validated successful AWS console SSO and 15-minute temporary credentials.
+- Verified least-privilege EC2 permissions through IAM Policy Simulator.
+- Correlated successful authentication events using AWS CloudTrail and Microsoft Entra sign-in logs.
+
 ### Enterprise Identity Lifecycle Management
 
 - Created eight fictional employee identities and four departmental security groups in Microsoft Entra ID.
@@ -71,6 +80,13 @@ reran all six published offline validation tests.
 - Investigated interrupted sign-ins and password expiration issues.
 - Reviewed authentication details, application assignments, and administrative audit events.
 - Documented configuration, troubleshooting, and access validation with 28 evidence screenshots.
+
+---
+
+### Cloud Security Detection & Incident Response
+
+- Developed an offline Python-based security detection lab using sample CloudTrail events.
+- Documented incident analysis, security monitoring, response recommendations, and automated validation.
 
 ---
 
